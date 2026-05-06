@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Erbil Restaurant - Authentic Iraqi & Mediterranean Cuisine">
+    <title>Erbil Restaurant | مطعم اربيل العراقي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Kufi+Arabic:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ============ LANGUAGE SELECTION OVERLAY ============ -->
+    <div id="languageOverlay" class="language-overlay active">
+        <video autoplay muted loop playsinline class="overlay-video">
+            <source src="videos/bg1.mp4" type="video/mp4">
+        </video>
+        <div class="overlay-tint"></div>
+
+        <div class="language-content">
+            <div class="logo-circle">
+                <div class="logo-text">
+                    <span class="logo-erbil">Erbil</span>
+                    <span class="logo-restaurant">Restaurant</span>
+                </div>
+                <svg class="logo-skyline" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10,40 L10,25 L25,25 L25,15 L40,15 L40,30 L55,30 L55,20 L70,20 L70,35 L85,35 L85,18 L100,18 L100,28 L115,28 L115,15 L130,15 L130,30 L145,30 L145,22 L160,22 L160,35 L175,35 L175,25 L190,25 L190,40 Z" fill="#000"/>
+                </svg>
+                <svg class="logo-cutlery" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                    <g stroke="#000" stroke-width="3" fill="none" stroke-linecap="round">
+                        <line x1="15" y1="15" x2="45" y2="45"/>
+                        <line x1="45" y1="15" x2="15" y2="45"/>
+                        <path d="M15,12 L18,18 L12,18 Z" fill="#000"/>
+                        <path d="M45,12 L48,18 L42,18 Z" fill="#000"/>
+                    </g>
+                </svg>
+            </div>
+
+            <h1 class="welcome-title">Welcome</h1>
+            <p class="welcome-subtitle">Please select your language</p>
+            <p class="welcome-subtitle-small">تکایە زمان هەڵبژێرە • Bitte wählen Sie eine Sprache • الرجاء اختيار اللغة</p>
+
+            <div class="language-buttons">
+                <button class="lang-btn" data-lang="ku">
+                    <span class="lang-flag">
+                        <!-- Kurdistan Flag: red, white (with sun), green -->
+                        <svg viewBox="0 0 60 36" xmlns="http://www.w3.org/2000/svg" class="flag-svg">
+                            <rect width="60" height="12" y="0" fill="#ED1C24"/>
+                            <rect width="60" height="12" y="12" fill="#FFFFFF"/>
+                            <rect width="60" height="12" y="24" fill="#0FA04C"/>
+                            <g transform="translate(30, 18)">
+                                <circle r="5" fill="#FFD500"/>
+                                <g fill="#FFD500">
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(0)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(17.14)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(34.29)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(51.43)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(68.57)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(85.71)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(102.86)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(120)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(137.14)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(154.29)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(171.43)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(188.57)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(205.71)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(222.86)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(240)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(257.14)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(274.29)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(291.43)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(308.57)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(325.71)"/>
+                                    <polygon points="0,-5 0.6,-8 -0.6,-8" transform="rotate(342.86)"/>
+                                </g>
+                            </g>
+                        </svg>
+                    </span>
+                    <span class="lang-name">کوردی</span>
+                    <span class="lang-sub">Kurdish</span>
+                </button>
+                <button class="lang-btn" data-lang="ar">
+                    <span class="lang-flag">
+                        <!-- Iraq Flag: red, white, black with green takbir -->
+                        <svg viewBox="0 0 60 36" xmlns="http://www.w3.org/2000/svg" class="flag-svg">
+                            <rect width="60" height="12" y="0" fill="#CE1126"/>
+                            <rect width="60" height="12" y="12" fill="#FFFFFF"/>
+                            <rect width="60" height="12" y="24" fill="#000000"/>
+                            <text x="30" y="20" font-family="serif" font-size="7" font-weight="bold" fill="#007A3D" text-anchor="middle">الله أكبر</text>
+                        </svg>
+                    </span>
+                    <span class="lang-name">العربية</span>
+                    <span class="lang-sub">Arabic</span>
+                </button>
+                <button class="lang-btn" data-lang="en">
+                    <span class="lang-flag">
+                        <!-- United Kingdom Flag (Union Jack) -->
+                        <svg viewBox="0 0 60 36" xmlns="http://www.w3.org/2000/svg" class="flag-svg">
+                            <rect width="60" height="36" fill="#012169"/>
+                            <path d="M0,0 L60,36 M60,0 L0,36" stroke="#FFFFFF" stroke-width="7.2"/>
+                            <path d="M0,0 L60,36" stroke="#C8102E" stroke-width="2.4"/>
+                            <path d="M60,0 L0,36" stroke="#C8102E" stroke-width="2.4"/>
+                            <rect x="25" y="0" width="10" height="36" fill="#FFFFFF"/>
+                            <rect x="0" y="13" width="60" height="10" fill="#FFFFFF"/>
+                            <rect x="27" y="0" width="6" height="36" fill="#C8102E"/>
+                            <rect x="0" y="15" width="60" height="6" fill="#C8102E"/>
+                        </svg>
+                    </span>
+                    <span class="lang-name">English</span>
+                    <span class="lang-sub">English</span>
+                </button>
+                <button class="lang-btn" data-lang="de">
+                    <span class="lang-flag">
+                        <!-- Germany Flag: black, red, gold -->
+                        <svg viewBox="0 0 60 36" xmlns="http://www.w3.org/2000/svg" class="flag-svg">
+                            <rect width="60" height="12" y="0" fill="#000000"/>
+                            <rect width="60" height="12" y="12" fill="#DD0000"/>
+                            <rect width="60" height="12" y="24" fill="#FFCE00"/>
+                        </svg>
+                    </span>
+                    <span class="lang-name">Deutsch</span>
+                    <span class="lang-sub">German</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ MAIN MENU CONTENT ============ -->
+    <main id="mainContent" class="main-content">
+
+        <!-- Background videos with crossfade loop -->
+        <div class="bg-video-container">
+            <video class="bg-video bg-video-1 active" autoplay muted loop playsinline>
+                <source src="videos/bg1.mp4" type="video/mp4">
+            </video>
+            <video class="bg-video bg-video-2" autoplay muted loop playsinline>
+                <source src="videos/bg2.mp4" type="video/mp4">
+            </video>
+            <div class="bg-overlay"></div>
+        </div>
+
+        <!-- Header -->
+        <header class="site-header">
+            <div class="header-inner">
+                <div class="header-logo">
+                    <div class="header-logo-circle">
+                        <span class="header-logo-text">Erbil</span>
+                    </div>
+                    <div class="header-titles">
+                        <h2 class="header-title" data-i18n="restaurant_name">Erbil Restaurant</h2>
+                        <p class="header-subtitle" data-i18n="restaurant_tagline">Authentic Iraqi Cuisine</p>
+                    </div>
+                </div>
+
+                <div class="header-controls">
+                    <button class="lang-switch" id="langSwitch" aria-label="Change language">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/>
+                        </svg>
+                        <span data-i18n="change_lang">Language</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <p class="hero-pretitle" data-i18n="hero_welcome">Welcome to</p>
+                <h1 class="hero-title">Erbil <span>Restaurant</span></h1>
+                <p class="hero-tagline" data-i18n="hero_tagline">Where tradition meets flavor</p>
+                <div class="hero-divider">
+                    <span class="divider-line"></span>
+                    <svg width="30" height="30" viewBox="0 0 60 60" fill="none">
+                        <g stroke="#e63946" stroke-width="2.5" stroke-linecap="round">
+                            <line x1="15" y1="15" x2="45" y2="45"/>
+                            <line x1="45" y1="15" x2="15" y2="45"/>
+                        </g>
+                    </svg>
+                    <span class="divider-line"></span>
+                </div>
+                <p class="hero-description" data-i18n="hero_description">Experience the rich tastes of Iraqi and Mediterranean cuisine, prepared with love and tradition.</p>
+            </div>
+        </section>
+
+        <!-- Category Navigation -->
+        <nav class="category-nav" id="categoryNav">
+            <div class="category-nav-inner" id="categoryNavInner"></div>
+        </nav>
+
+        <!-- Menu Sections -->
+        <section class="menu-container" id="menuContainer"></section>
+
+        <!-- Allergens Info -->
+        <section class="allergens-section">
+            <h3 class="allergens-title" data-i18n="allergens_title">Allergen Information</h3>
+            <p class="allergens-text" id="allergensText"></p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span>Erbil Restaurant</span>
+                </div>
+                <p class="footer-tagline" data-i18n="footer_tagline">Authentic taste of Iraq & Mediterranean</p>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2026 Erbil Restaurant. <span data-i18n="all_rights">All rights reserved.</span></p>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
