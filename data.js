@@ -244,16 +244,6 @@ const MENU_DATA = {
               en: { name: "Kebab (Minced Skewer)", desc: "2 × Iraqi grilled kebab over charcoal" },
               ku: { name: "کەباب (شیشی هاراو)", desc: "٢ کەبابی عێراقی برژاو لەسەر خەڵووز" },
               ar: { name: "كباب (سيخ مفروم)", desc: "٢ كباب عراقي مشوي على الفحم" } },
-            { num: "81", price: "14,00 €", allergens: "",
-              de: { name: "Adana Kebab (scharf)", desc: "2 × Iraqi gegrillter Kebab auf Holzkohle (scharf)" },
-              en: { name: "Adana Kebab (spicy)", desc: "2 × Iraqi grilled kebab over charcoal (spicy)" },
-              ku: { name: "کەبابی ئەدەنا (تون)", desc: "٢ کەبابی عێراقی برژاو لەسەر خەڵووز (تون)" },
-              ar: { name: "كباب أضنة (حار)", desc: "٢ كباب عراقي مشوي على الفحم (حار)" } },
-            { num: "82", price: "8,00 €", allergens: "",
-              de: { name: "Kebab (Hackspieß)", desc: "1 × Iraqi gegrillter Kebab auf Holzkohle" },
-              en: { name: "Kebab (Minced Skewer)", desc: "1 × Iraqi grilled kebab over charcoal" },
-              ku: { name: "کەباب (شیشی هاراو)", desc: "١ کەبابی عێراقی برژاو لەسەر خەڵووز" },
-              ar: { name: "كباب (سيخ مفروم)", desc: "١ كباب عراقي مشوي على الفحم" } },
             { num: "83", price: "15,00 €", allergens: "",
               de: { name: "Lammleber", desc: "2 × gegrillte Lammleber auf Holzkohle" },
               en: { name: "Lamb Liver", desc: "2 × grilled lamb liver over charcoal" },
@@ -360,21 +350,11 @@ const MENU_DATA = {
 
         // ===== SUPPEN =====
         suppen: [
-            { num: "90", price: "6,00 €", allergens: "a,i",
-              de: { name: "Tomatensuppe mit Brot", desc: "" },
-              en: { name: "Tomato Soup with Bread", desc: "" },
-              ku: { name: "شۆربای تەماتە لەگەڵ نان", desc: "" },
-              ar: { name: "شوربة الطماطم مع الخبز", desc: "" } },
             { num: "91", price: "6,00 €", allergens: "a,i",
               de: { name: "Linsensuppe mit Brot", desc: "" },
               en: { name: "Lentil Soup with Bread", desc: "" },
               ku: { name: "شۆربای نیسک لەگەڵ نان", desc: "" },
-              ar: { name: "شوربة العدس مع الخبز", desc: "" } },
-            { num: "92", price: "6,00 €", allergens: "a,i",
-              de: { name: "Hühnersuppe mit Brot", desc: "" },
-              en: { name: "Chicken Soup with Bread", desc: "" },
-              ku: { name: "شۆربای مریشک لەگەڵ نان", desc: "" },
-              ar: { name: "شوربة الدجاج مع الخبز", desc: "" } }
+              ar: { name: "شوربة العدس مع الخبز", desc: "" } }
         ],
 
         // ===== KINDER =====
@@ -383,22 +363,7 @@ const MENU_DATA = {
               de: { name: "Chicken Nuggets (6 Stück)", desc: "Pommes frites, Ketchup oder Mayonnaise" },
               en: { name: "Chicken Nuggets (6 Pieces)", desc: "French fries, ketchup or mayonnaise" },
               ku: { name: "ناگێتی مریشک (٦ دانە)", desc: "فرنش فرایز، کەچەپ یان مایۆنیز" },
-              ar: { name: "ناجتس دجاج (٦ قطع)", desc: "بطاطس مقلية، كاتشب أو مايونيز" } },
-            { num: "73", price: "5,80 €", allergens: "a,e,g",
-              de: { name: "01 Margarita (26 cm)", desc: "mit Tomatensoße, Käse" },
-              en: { name: "01 Margarita (26 cm)", desc: "with tomato sauce, cheese" },
-              ku: { name: "٠١ مارگاریتا (٢٦ سم)", desc: "لەگەڵ سۆسی تەماتە، پەنیر" },
-              ar: { name: "٠١ مارغريتا (٢٦ سم)", desc: "مع صلصة الطماطم، جبن" } },
-            { num: "74", price: "6,20 €", allergens: "a,b",
-              de: { name: "02 Prosciutto (26 cm)", desc: "mit Tomatensoße, Schinken, Käse" },
-              en: { name: "02 Prosciutto (26 cm)", desc: "with tomato sauce, ham, cheese" },
-              ku: { name: "٠٢ پرۆشوتو (٢٦ سم)", desc: "لەگەڵ سۆسی تەماتە، هام، پەنیر" },
-              ar: { name: "٠٢ بروشوتو (٢٦ سم)", desc: "مع صلصة الطماطم، لحم مقدد، جبن" } },
-            { num: "75", price: "6,20 €", allergens: "a,e,g",
-              de: { name: "03 Salami (26 cm)", desc: "mit Tomatensoße, Salami, Käse" },
-              en: { name: "03 Salami (26 cm)", desc: "with tomato sauce, salami, cheese" },
-              ku: { name: "٠٣ سالامی (٢٦ سم)", desc: "لەگەڵ سۆسی تەماتە، سالامی، پەنیر" },
-              ar: { name: "٠٣ سلامي (٢٦ سم)", desc: "مع صلصة الطماطم، سلامي، جبن" } }
+              ar: { name: "ناجتس دجاج (٦ قطع)", desc: "بطاطس مقلية، كاتشب أو مايونيز" } }
         ],
 
         // ===== FINGERFOOD =====
